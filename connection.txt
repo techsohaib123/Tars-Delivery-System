@@ -1,0 +1,1 @@
+Scaffold-DbContext "Server=DESKTOP-8BL3MIG\SQLEXPRESS02;Database=tars;Trusted_Connection=True;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -ContextDir Data -OutputDir Models -F
